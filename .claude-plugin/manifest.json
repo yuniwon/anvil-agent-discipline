@@ -1,0 +1,12 @@
+{
+  "name": "anvil-agent-discipline",
+  "displayName": "ANVIL Agent Discipline",
+  "version": "1.0.0",
+  "description": "Clean-room operating discipline for scoped, verified agent work.",
+  "skills": [
+    {
+      "name": "anvil-agent-discipline",
+      "path": "../skills/anvil-agent-discipline/SKILL.md"
+    }
+  ]
+}

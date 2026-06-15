@@ -1,0 +1,21 @@
+# OS/editor
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python/cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local runtime
+.env
+.env.*
+!.env.example
+
+# Temporary packaging
+/tmp/
+dist/

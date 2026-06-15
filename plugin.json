@@ -1,0 +1,32 @@
+{
+  "name": "anvil-agent-discipline",
+  "displayName": "ANVIL Agent Discipline",
+  "version": "1.0.0",
+  "description": "Clean-room agent workflow discipline: spec-first execution, scope guard, no gold-plating, evidence-bound verification, and release-ready reports.",
+  "license": "MIT",
+  "author": "Wooyeon Won",
+  "homepage": "https://github.com/yuniwon/anvil-agent-discipline",
+  "repository": "https://github.com/yuniwon/anvil-agent-discipline",
+  "keywords": [
+    "agent-workflow",
+    "ai-agents",
+    "hermes-agent",
+    "codex",
+    "claude",
+    "skill",
+    "verification",
+    "clean-room"
+  ],
+  "skills": [
+    {
+      "name": "anvil-agent-discipline",
+      "path": "skills/anvil-agent-discipline/SKILL.md",
+      "category": "software-development"
+    }
+  ],
+  "compatibility": {
+    "hermesAgent": ">=0.0.0",
+    "claude": "copy SKILL.md into project or skill context",
+    "codex": "copy SKILL.md into task instructions or agent handoff"
+  }
+}
